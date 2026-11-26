@@ -1,5 +1,5 @@
 <h1 align="center">
-  <br>Luci-app-TinyFM<br>
+  <br>Luci app TinyFM<br>
 </h1>
 
 <p align="center">
